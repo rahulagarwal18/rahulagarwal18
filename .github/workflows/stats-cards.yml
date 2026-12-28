@@ -20,7 +20,7 @@ jobs:
           python-version: "3.12"
       - name: Generate cards
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
         run: python .github/scripts/stats_cards.py
       - name: Commit if changed
         run: |
